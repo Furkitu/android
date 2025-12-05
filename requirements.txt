@@ -1,4 +1,2 @@
 flet
 yt-dlp
-certifi
-requests

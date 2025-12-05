@@ -1,10 +1,7 @@
 import flet as ft
 import yt_dlp
 import os
-import certifi
-
-# SSL Fix
-os.environ['SSL_CERT_FILE'] = certifi.where()
+import os
 
 def main(page: ft.Page):
     # App Settings
